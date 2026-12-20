@@ -1,0 +1,57 @@
+.team {--muted:#53696c}
+.team-panel {padding-bottom:14px}
+.team-panel>.br-between:first-child {margin-bottom:22px}
+.team-search,.team-name,.team-status,.team-locked,.team-info,.team-actions,.team-pass {display:flex;align-items:center;gap:9px}
+.team-search {padding:0 11px;border-radius:9px;border:1px solid #d4deda;height:39px;color:var(--muted);font-size:13px;max-width:100%}
+.team-search input {min-width:0;width:180px;outline:none;color:var(--ink)}
+.team-search:focus-within,.team-dialog input:focus-visible {outline:2px solid var(--teal);outline-offset:2px}
+.team-head,.team-row {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(115px,1fr) minmax(110px,.85fr) 110px;gap:14px;align-items:center;padding:15px 12px}
+.team-row {border-bottom:1px solid var(--line);min-height:74px}
+.team-name,.team-identity {overflow-wrap:anywhere}
+.team-name b {min-width:0;font-weight:600}
+.team-name>span,.team-emblem {background:#e2f1ec;color:#13685e;display:grid;place-items:center;border-radius:50%;width:36px;height:36px;font-weight:650;font-size:13px;flex:none}
+.team-head,.team-foot,.team-locked,.team-status,.team-info,.team-muted,.team-dialog small {font-size:13px;color:var(--muted)}
+.team-head {background:#f5f7f6;border-radius:8px;font-weight:600;padding-block:11px}
+.team-locked,.team-row .br-control {justify-self:end;gap:6px}
+.team-badges {display:flex;flex-wrap:wrap;gap:5px}
+.team-badges span {background:#edf2f6;color:#385169;border-radius:8px;font-size:12px;padding:4px 9px;font-weight:600}
+.team-badges span:nth-last-child(2) {background:#fdf0db;color:#7f430b}
+.team-foot {padding-top:14px}
+.team-info svg {flex:none}
+.team-notice {background:#dcefe8;border-radius:10px;padding:13px 17px;overflow-wrap:anywhere}
+.team-dialog {border:none;position:fixed;margin:auto;width:min(460px,94vw);max-height:92dvh;color:var(--ink);background:white;border-radius:21px;padding:clamp(18px,4vw,30px);box-shadow:0 24px 90px #061f3040}
+.team-dialog::backdrop {background:#081d29a8}
+.team-dialog .team-emblem {width:48px;height:48px;border-radius:16px;margin-bottom:17px}
+.team-dialog .team-close,.team-pass button {color:var(--muted);padding:7px;border-radius:8px}
+.team-dialog .team-close {position:absolute;top:16px;right:16px}
+.team-dialog .team-close:hover,.team-pass button:hover {background:#f1f5f3}
+.team-dialog h2 {font-size:24px;letter-spacing:-.04em}
+.team-dialog p {margin:12px 0 18px;line-height:1.55}
+.team-dialog .team-identity {font-size:16px;font-weight:600;color:#126e63}
+.team-dialog :is(legend,label:not(.team-role)) {display:block;font-weight:600;margin:17px 0 8px}
+.team-dialog #staff-name,.team-pass {border:1px solid #c5d3cf;border-radius:9px;width:100%;padding:10px 13px}
+.team-dialog small {display:block;line-height:1.5;margin-top:5px}
+.team-role {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:12px;margin-bottom:9px;border:1px solid #d4deda;border-radius:12px;cursor:pointer}
+.team-role:has(input:checked) {background:#f1faf7;border-color:var(--teal)}
+.team-role input {accent-color:var(--teal);height:17px;width:17px}
+.team-role svg {color:var(--teal)}
+.team-actions {justify-content:flex-end;flex-wrap:wrap;margin-top:22px}
+.team-dialog .team-switch {font-weight:600;color:#9c371d;margin-top:19px;border-top:1px solid var(--line);padding-top:16px;text-align:left;width:100%}
+.team-dialog .team-danger {background:#aa351e;border-color:#aa351e}
+.team-pass {padding:6px 7px 6px 10px;gap:4px}
+.team-pass input {font:14px ui-monospace,monospace;flex:1;min-width:0}
+@media(max-width:950px){
+  .team-head {display:none}
+  .team-row {grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding-inline:0}
+  .team-name {grid-column:1;grid-row:1}
+  .team-row .br-control,.team-locked {grid-column:2;grid-row:1}
+  .team-status {justify-self:end}
+  .team-row:first-child {border-top:1px solid var(--line)}
+  .team .br-tools {max-width:100%}
+  .team-search {min-width:0;flex:1 1 175px}
+  .team-search input {width:100%}
+}
+@media(max-width:420px){
+  .team-name>span {display:none}
+  .team-row .br-control {padding:6px 8px}
+}
